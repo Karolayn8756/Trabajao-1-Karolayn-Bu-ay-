@@ -67,7 +67,7 @@ if __name__ == '__main__':
     print("="*50)
 
     # TAREA 1:
-    new_user = create_user_sync("Diana", "diana@example.com")
+    new_user = create_user_sync("Karolayn", "karolayn@gmail.com")
     
     # TAREA 2:
     if new_user:

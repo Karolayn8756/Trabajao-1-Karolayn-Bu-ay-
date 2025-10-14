@@ -5,9 +5,9 @@ app = Flask(__name__)  # Crea la aplicación Flask
 
 # Simula una base de datos de usuarios en un diccionario
 users_db = {
-    1: {"id": 1, "name": "Alice", "email": "alice@example.com"},
-    2: {"id": 2, "name": "Bob", "email": "bob@example.com"},
-    3: {"id": 3, "name": "Charlie", "email": "charlie@example.com"}
+    1: {"id": 1, "name": "Emilia", "email": "emi@example.com"},
+    2: {"id": 2, "name": "Eduardo", "email": "edu@example.com"},
+    3: {"id": 3, "name": "Daniel", "email": "dani@example.com"}
 }
 
 # Ruta para obtener un usuario por su ID
