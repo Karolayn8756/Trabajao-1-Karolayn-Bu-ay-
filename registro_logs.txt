@@ -1,0 +1,56 @@
+[2025-10-14 14:59:30] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 14:59:30] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 14:59:30] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 14:59:30] --- Intentando recuperar un archivo ---
+[2025-10-14 14:59:30] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 14:59:30] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 14:59:30] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 14:59:39] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 14:59:39] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 14:59:39] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 14:59:39] --- Intentando recuperar un archivo ---
+[2025-10-14 14:59:39] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 14:59:39] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 14:59:39] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 15:01:16] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 15:01:16] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 15:01:16] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 15:01:16] --- Intentando recuperar un archivo ---
+[2025-10-14 15:01:16] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 15:01:16] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 15:01:16] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 15:01:18] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 15:01:18] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 15:01:18] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 15:01:18] --- Intentando recuperar un archivo ---
+[2025-10-14 15:01:18] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 15:01:18] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 15:01:18] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 15:01:19] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 15:01:19] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 15:01:19] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 15:01:19] --- Intentando recuperar un archivo ---
+[2025-10-14 15:01:19] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 15:01:19] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 15:01:19] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 15:01:20] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 15:01:20] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 15:01:20] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 15:01:20] --- Intentando recuperar un archivo ---
+[2025-10-14 15:01:20] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 15:01:20] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 15:01:20] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 15:01:20] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 15:01:20] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 15:01:20] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 15:01:20] --- Intentando recuperar un archivo ---
+[2025-10-14 15:01:20] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 15:01:20] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 15:01:20] Archivo 'archivo2.txt' encontrado en el nodo B
+[2025-10-14 16:08:25] Se almacenó 'archivo1.txt' en el nodo A
+[2025-10-14 16:08:25] Se almacenó 'archivo2.txt' en el nodo B
+[2025-10-14 16:08:25] Se almacenó 'archivo3.txt' en el nodo C
+[2025-10-14 16:08:25] --- Intentando recuperar un archivo ---
+[2025-10-14 16:08:25] Buscando 'archivo2.txt' en el nodo A...
+[2025-10-14 16:08:25] Buscando 'archivo2.txt' en el nodo B...
+[2025-10-14 16:08:25] Archivo 'archivo2.txt' encontrado en el nodo B
